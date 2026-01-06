@@ -1,0 +1,198 @@
+
+/* cheking size:1000px */
+@media only screen and (min-width:992px) and (max-width:1200px){
+.area{
+     width: 970px;
+ } 
+.menu {
+    width: 650px;
+}
+.header {
+        padding: 5px 12px;
+        width: 930px;
+ }
+.banner img {
+        width: 954px;
+    }
+.singel-service {
+    width: 251px;
+}
+.about-left {
+            width: 611px;
+}
+.about-menu {
+            width: 224px;
+}
+.about-left h4, .about-menu h4 {
+         font-size: 28px;
+ }
+.footer {
+    margin-bottom: 50%;
+}
+.service-page .singel-service {
+    width: 250px; 
+}
+.singel-service:last-child, .service-page 
+.singel-service:nth-child(4) {
+        margin-right: 30px;
+}
+.single-gallery {
+    width: 220px;
+}
+.contact-form {
+    width: 610px;
+}
+.contact-form h4, .contact-address h4 {
+    font-size: 27px;
+    margin-bottom: 34px;
+}
+.contact-address {
+    width: 261px;
+}
+
+
+}
+/* cheking size:800px */
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+.area{
+       width: 750px;
+ }
+.logo a img {
+        width: 82px;
+}
+.menu {
+    width: 720px;
+}
+.menu ul {
+    margin-top: 30px;
+}
+.menu ul li a {
+    padding: 10px;
+}
+.banner img {
+    width: 785px;
+}
+.menu {
+    width: 470px;
+}
+.singel-service {
+    width: 200px;
+    margin-right: 14px;
+}
+.banner img {
+    width: 753px;
+    height: 265px;
+}
+.singel-service h4 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+.about-menu {
+    width: 245px;
+}
+.footer {
+    margin-bottom: 100%;
+}
+.about-left {
+    width: 365px;
+}
+.contact-address {
+    width: 100%;
+    margin-top: 4px;
+}
+.single-gallery {
+    width: 165px;
+}
+.singel-service:last-child, .service-page 
+.singel-service:nth-child(4) {
+        margin-right: 30px;
+}
+.service-page .singel-service {
+    width: 190px;
+}
+.singel-service {
+    width: 190px;
+    margin-right: 15px;
+}
+}
+
+
+
+
+
+/* cheking size:400px */
+@media only screen and (max-width: 767px){
+    .area{
+        width: 320px;
+    }
+.banner img {
+    width: 100%;
+
+}
+.menu, .about-menu {
+    float: right;
+    width: 313px;
+}
+.menu ul {
+    text-align: left;
+}
+.titel h4 {
+    font-size: 28px;
+    margin: 25px 0;
+}
+.singel-service {
+    width: 100%;
+    margin-bottom: 20px;
+}
+.singel-service {
+    width: 306px;
+    margin-bottom: 30px;
+}
+.about-left {
+    width: 332px;
+    margin-top: -80px;
+}
+.menu, .about-menu {
+    margin-top: -5px;
+}
+.about-menu h4, .about-left h4 {
+    font-size: 31px;
+}
+.footer {
+    width: 311px;
+    margin-bottom: 100%;
+}
+.service-page .singel-service, .single-gallery {
+    width: 100%;
+}
+.contact-form {
+    width: 303px;
+}
+.contact-address {
+    width: 100%;
+}
+.contact-address ul {
+    width: 186px;
+}
+.contact-form h4, .contact-address h4 {
+    font-size: 25px;
+    margin-bottom: -2px;
+}
+.contact-form h4, .contact-address h4 {
+    font-size: 25px;
+    margin-bottom: 32px;
+    margin-left: 49px;
+}
+.contact-address {
+    margin-right: 54px;
+}
+
+}
+
+
+
+@media only screen and (min-width: 480px) and (max-width: 767px){
+    .area{
+        width: 450px;
+    }
+}
